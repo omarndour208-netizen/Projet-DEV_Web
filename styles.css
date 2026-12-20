@@ -1,0 +1,47 @@
+
+body{
+    padding: 10px;
+}
+
+.navbar{
+    background-color: #b55c2e;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.navbar .logo{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 5px;
+
+}
+.nav-link{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: inline;
+}
+.navbar .nav-link:hover{
+    background-color: #cb5114;
+    border-radius: 5px;
+}
+/* Active link styling à faire dans JavaScript */
+.nav-link.active{
+    background-color: #cb5114;
+    cursor: default;
+    border-radius: 5px;
+}
+
+nav li{
+    list-style-type: none;
+    display: inline-block;
+    margin-right: 10px;
+}

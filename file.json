@@ -1,0 +1,31 @@
+{
+    "nom": "Amicale des Etudiants de l'UFR des Sciences Appliquées et Technologies",
+    "sigle": "AMESAT",
+    "UFR": "Sciences Appliquées et Technologies",
+    "description": "Le programme de Sciences Appliquées et Technologies (SAT) est conçu pour fournir aux étudiants une solide formation en sciences appliquées et en technologie. Il couvre un large éventail de sujets, y compris la physique, la chimie, les mathématiques, l'informatique et l'ingénierie. Les étudiants acquièrent des compétences pratiques et théoriques qui les préparent à des carrières dans divers domaines technologiques et scientifiques.",
+    "categorie": "amicale",
+    "activites": [
+        {
+            "nom": "Ateliers de codage",
+            "description": "Des sessions pratiques où les étudiants peuvent apprendre et améliorer leurs compétences en programmation."
+        },
+        {
+            "nom": "Conférences invitées",
+            "description": "Des experts de l'industrie et du milieu académique viennent partager leurs connaissances et expériences."
+        },
+        {
+            "nom": "Projets collaboratifs",
+            "description": "Les étudiants travaillent ensemble sur des projets technologiques pour appliquer leurs connaissances théoriques."
+        }
+    ],
+    "date-creation": "2023-01-15",
+    "membres": 100,
+    "email": "amesat@ugb.edu.sn",
+    "telephone": "+221 33 123 45 67",
+    "reseaux-sociaux": {
+        "facebook": "https://www.facebook.com/amesat",
+        "twitter": "https://twitter.com/amesat",
+        "instagram": "https://www.instagram.com/amesat"
+    },
+    "logo": "https://www.ugb.edu.sn/images/amesat_logo.png"
+}

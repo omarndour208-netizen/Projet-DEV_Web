@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creer une association</title>
+</head>
+<body>
+    <div class="navbar-container"></div>
+    <div class="create-association-form">
+        <h1>Créer une association</h1>
+        <form action="" method="POST">
+            <label for="name">Nom de l'association:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="sigle">Sigle:</label>
+            <input type="text" id="sigle" name="sigle" required><br><br>
+
+            <label for="logo">Logo de l'association:</label>
+            <input type="file" id="logo" name="logo" accept="image/*" required><br><br>
+
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" required></textarea><br><br>
+
+            <label for="category">Catégorie:</label>
+            <select id="category" name="category" required>
+                <option value="">Sélectionnez une catégorie</option>
+                <option value="scientifique">Scientifique</option>
+                <option value="culturelle">Culturelle</option>
+                <option value="sportive">Sportive</option>
+                <option value="religieuse">Religieuse</option>
+                <option value="humanitaire">Humanitaire</option>
+                <option value="amicale">Amicale</option>
+                <option value="autre">Autre</option>
+            </select><br><br>
+
+            <label for="date-creation">Date de création:</label>
+            <input type="date" id="date-creation" name="date-creation" required><br><br>
+
+            <label for="contact_email">Email de contact:</label>
+            <input type="email" id="contact_email" name="contact_email" required><br><br>
+
+            <label for="contact_phone">Numéro de téléphone de contact:</label>
+            <input type="tel" id="contact_phone" name="contact_phone"><br><br>
+
+            <button type="submit">Créer l'association</button>
+        </form>
+</body>
+</html>
