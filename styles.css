@@ -3,6 +3,7 @@ body{
     padding: 10px;
 }
 
+/* Styles pour la barre de navigation */
 .navbar{
     background-color: #b55c2e;
     overflow: hidden;
@@ -21,7 +22,6 @@ body{
     text-align: center;
     padding: 5px 10px;
     border-radius: 5px;
-
 }
 .nav-link{
     color: white;
@@ -44,4 +44,37 @@ nav li{
     list-style-type: none;
     display: inline-block;
     margin-right: 10px;
+}
+
+/* Styles pour la section de recherche et de filtrage */
+.rechercher{
+    display: flex;
+    align-items: center;
+}
+.rechercher .search-bar{
+    width: 300px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.rechercher .search-button{
+    padding: 6px 10px;
+    background-color: #b55c2e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.rechercher .search-button:hover{
+    background-color: #cb5114;
+}
+
+.rechercher .filter-label{
+    margin: 1 8px;
+}
+
+.rechercher #categorie-select{
+    display: none;
 }

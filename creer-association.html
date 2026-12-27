@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Creer une association</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="navbar-container"></div>
     <div class="create-association-form">
         <h1>Créer une association</h1>
-        <form action="" method="POST">
+        <form action="" method="POST" id="association-form">
             <label for="name">Nom de l'association:</label>
             <input type="text" id="name" name="name" required><br><br>
 
@@ -18,7 +19,8 @@
 
             <label for="logo">Logo de l'association:</label>
             <input type="file" id="logo" name="logo" accept="image/*" required><br><br>
-
+            <img id="logo-preview" src="#" alt="Aperçu du logo" style="display: none; max-width: 200px;"><br><br>
+            
             <label for="description">Description:</label>
             <textarea id="description" name="description" required></textarea><br><br>
 
@@ -45,5 +47,40 @@
 
             <button type="submit">Créer l'association</button>
         </form>
+    </div>
+    <script>
+        const associationForm = document.querySelector('#association-form');
+        const nameInput = document.querySelector('#name');
+        const sigleInput = document.querySelector('#sigle');
+        const logoInput = document.querySelector('#logo');
+        const descriptionInput = document.querySelector('#description');
+        const categorySelect = document.querySelector('#category');
+        const dateCreationInput = document.querySelector('#date-creation');
+        const contactEmailInput = document.getElementById('contact_email');
+        const contactPhoneInput = document.getElementById('contact_phone');
+
+        switch (id) {
+            case nameInput:
+                nameInput.value = "idrissa"
+                break;
+            case sigleInput:
+                 sigleInput.value = ""
+                break;
+            case logoInput:
+                 logoInput.value = ""
+                break;
+            case descriptionInput:
+                descriptionInput.value = ""
+                
+                 
+        
+            default:
+                break;
+        }
+    </script>
+        
+
+
+<script src="script.js"></script>
 </body>
 </html>
