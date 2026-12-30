@@ -3,29 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creer une association</title>
+    <title>Proposer une association - UGB Associations</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="navbar-container"></div>
-    <div class="create-association-form">
-        <h1>Créer une association</h1>
-        <form action="" method="POST" id="association-form">
-            <label for="name">Nom de l'association:</label>
-            <input type="text" id="name" name="name" required><br><br>
+    <main class="create-association-form">
+        <h1>Proposer une association</h1>
+        <p>Les propositions apparaîtront dans l'annuaire avec le statut « En attente de validation ».</p>
+        <form id="association-form" novalidate>
+            <label for="name">Nom de l'association :</label>
+            <input type="text" id="name" name="name" required aria-describedby="name-error">
+            <span class="field-error" id="name-error"></span>
 
-            <label for="sigle">Sigle:</label>
-            <input type="text" id="sigle" name="sigle" required><br><br>
+            <label for="sigle">Sigle :</label>
+            <input type="text" id="sigle" name="sigle" required aria-describedby="sigle-error">
+            <span class="field-error" id="sigle-error"></span>
 
-            <label for="logo">Logo de l'association:</label>
-            <input type="file" id="logo" name="logo" accept="image/*" required><br><br>
-            <img id="logo-preview" src="#" alt="Aperçu du logo" style="display: none; max-width: 200px;"><br><br>
-            
-            <label for="description">Description:</label>
-            <textarea id="description" name="description" required></textarea><br><br>
-
-            <label for="category">Catégorie:</label>
-            <select id="category" name="category" required>
+            <label for="category">Catégorie :</label>
+            <select id="category" name="category" required aria-describedby="category-error">
                 <option value="">Sélectionnez une catégorie</option>
                 <option value="scientifique">Scientifique</option>
                 <option value="culturelle">Culturelle</option>
@@ -33,54 +29,41 @@
                 <option value="religieuse">Religieuse</option>
                 <option value="humanitaire">Humanitaire</option>
                 <option value="amicale">Amicale</option>
+                <option value="academique">Académique</option>
+                <option value="sociale">Sociale</option>
                 <option value="autre">Autre</option>
-            </select><br><br>
+            </select>
+            <span class="field-error" id="category-error"></span>
 
-            <label for="date-creation">Date de création:</label>
-            <input type="date" id="date-creation" name="date-creation" required><br><br>
+            <label for="ufr">UFR :</label>
+            <input type="text" id="ufr" name="ufr" required aria-describedby="ufr-error">
+            <span class="field-error" id="ufr-error"></span>
 
-            <label for="contact_email">Email de contact:</label>
-            <input type="email" id="contact_email" name="contact_email" required><br><br>
+            <label for="description">Description (au moins 30 caractères) :</label>
+            <textarea id="description" name="description" required aria-describedby="description-error"></textarea>
+            <span class="field-error" id="description-error"></span>
 
-            <label for="contact_phone">Numéro de téléphone de contact:</label>
-            <input type="tel" id="contact_phone" name="contact_phone"><br><br>
+            <label for="contact_email">E-mail du responsable :</label>
+            <input type="email" id="contact_email" name="contact_email" required aria-describedby="contact_email-error">
+            <span class="field-error" id="contact_email-error"></span>
 
-            <button type="submit">Créer l'association</button>
+            <label for="contact_phone">Téléphone du responsable :</label>
+            <input type="tel" id="contact_phone" name="contact_phone" required aria-describedby="contact_phone-error">
+            <span class="field-error" id="contact_phone-error"></span>
+
+            <label for="date-creation">Date de création :</label>
+            <input type="date" id="date-creation" name="date-creation" required aria-describedby="date-creation-error">
+            <span class="field-error" id="date-creation-error"></span>
+
+            <label for="logo">Lien vers le logo :</label>
+            <input type="url" id="logo" name="logo" required placeholder="https://exemple.com/logo.png" aria-describedby="logo-error">
+            <span class="field-error" id="logo-error"></span>
+
+            <button type="submit">Envoyer la proposition</button>
         </form>
-    </div>
-    <script>
-        const associationForm = document.querySelector('#association-form');
-        const nameInput = document.querySelector('#name');
-        const sigleInput = document.querySelector('#sigle');
-        const logoInput = document.querySelector('#logo');
-        const descriptionInput = document.querySelector('#description');
-        const categorySelect = document.querySelector('#category');
-        const dateCreationInput = document.querySelector('#date-creation');
-        const contactEmailInput = document.getElementById('contact_email');
-        const contactPhoneInput = document.getElementById('contact_phone');
-
-        switch (id) {
-            case nameInput:
-                nameInput.value = "idrissa"
-                break;
-            case sigleInput:
-                 sigleInput.value = ""
-                break;
-            case logoInput:
-                 logoInput.value = ""
-                break;
-            case descriptionInput:
-                descriptionInput.value = ""
-                
-                 
-        
-            default:
-                break;
-        }
-    </script>
-        
-
-
-<script src="script.js"></script>
+        <p id="association-success" role="status" aria-live="polite"></p>
+    </main>
+    <script src="script.js"></script>
+    <script type="module" src="js/associations.js"></script>
 </body>
 </html>

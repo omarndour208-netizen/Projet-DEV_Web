@@ -1,0 +1,99 @@
+[
+    {
+        "id": 1,
+        "nom": "Amicale des Etudiants de l'UFR des Sciences Appliquées et Technologies",
+        "sigle": "AMESAT",
+        "UFR": "Sciences Appliquées et Technologies",
+        "description": "Le programme de Sciences Appliquées et Technologies (SAT) est conçu pour fournir aux étudiants une solide formation en sciences appliquées et en technologie. Il couvre un large éventail de sujets, y compris la physique, la chimie, les mathématiques, l'informatique et l'ingénierie. Les étudiants acquièrent des compétences pratiques et théoriques qui les préparent à des carrières dans divers domaines technologiques et scientifiques.",
+        "categorie": "amicale",
+        "activites": [
+            {
+                "nom": "Ateliers de codage",
+                "description": "Des sessions pratiques où les étudiants peuvent apprendre et améliorer leurs compétences en programmation."
+            },
+            {
+                "nom": "Conférences invitées",
+                "description": "Des experts de l'industrie et du milieu académique viennent partager leurs connaissances et expériences."
+            },
+            {
+                "nom": "Projets collaboratifs",
+                "description": "Les étudiants travaillent ensemble sur des projets technologiques pour appliquer leurs connaissances théoriques."
+            }
+        ],
+        "date-creation": "2023-01-15",
+        "membres": 100,
+        "email": "amesat@ugb.edu.sn",
+        "telephone": "+221 33 123 45 67",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/amesat",
+            "twitter": "https://twitter.com/amesat",
+            "instagram": "https://www.instagram.com/amesat"
+        },
+        "logo": "",
+        "source": "https://www.facebook.com/amicalesat"
+    },
+    {
+        "id": 2,
+        "nom": "Amicale des Etudiants de l'UFR de SJP",
+        "sigle": "AMESJP",
+        "UFR": "Droit",
+        "description": "L'amicale des étudiants de l'UFR de Droit vise à promouvoir la solidarité et le développement professionnel des étudiants en droit.",
+        "categorie": "amicale",
+        "activites": [
+            {
+                "nom": "Séminaires juridiques",
+                "description": "Des séances d'étude et de discussion sur des questions juridiques actuelles."
+            },
+            {
+                "nom": "Ateliers de rédaction",
+                "description": "Des sessions pratiques pour améliorer les compétences en rédaction juridique."
+            }
+        ],
+        "date-creation": "2023-02-01",
+        "membres": 80,
+        "email": "amed@ugb.edu.sn",
+        "telephone": "+221 33 123 45 68",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/amed",
+            "twitter": "https://twitter.com/amed",
+            "instagram": "https://www.instagram.com/amed"
+        },
+        "logo": ""
+    },
+    {
+        "id": 3,
+        "nom": "Amicale des Etudiants de l'UFR de Médecine",
+        "sigle": "AMED",
+        "UFR": "Médecine",
+        "description": "L'amicale des étudiants de l'UFR de Médecine vise à promouvoir la solidarité et le développement professionnel des étudiants en médecine.",
+        "categorie": "amicale",
+        "activites": [
+            {
+                "nom": "Séminaires médicaux",
+                "description": "Des séances d'étude et de discussion sur des questions médicales actuelles."
+            },
+            {
+                "nom": "Ateliers de pratiques cliniques",
+                "description": "Des sessions pratiques pour améliorer les compétences en pratiques cliniques."
+            }
+        ],
+        "date-creation": "2023-03-01",
+        "membres": 120,
+        "email": "amed@ugb.edu.sn",
+        "telephone": "+221 33 123 45 69",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/amed",
+            "twitter": "https://twitter.com/amed",
+            "instagram": "https://www.instagram.com/amed"
+        },
+        "logo": ""
+    },
+    {
+        "id": 4,
+        "nom": "Club Informatique UGB",
+        "sigle": "CI-UGB",
+        "UFR": "Sciences Appliquées et Technologies",
+        "description": ""
+    }
+
+]

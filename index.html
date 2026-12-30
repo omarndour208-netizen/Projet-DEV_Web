@@ -1,39 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UGB Associations</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body>
+  <body>
     <div class="navbar-container"></div>
 
     <div class="content">
-        <h1>Bienvenue sur UGB Associations</h1>
-        <p >Découvrez les associations de l'Université Gaston Berger.</p>
+      <h1>Bienvenue sur UGB Associations</h1>
+      <p>Découvrez les associations de l'Université Gaston Berger.</p>
     </div>
 
     <div class="rechercher">
-        <input type="text" placeholder="Rechercher une association..." class="search-bar">
-        <img class="filter-label" onclick="toggleCategorySelect()" src="images/filtre.png" alt="Filtrer par catégorie" width="20" height="20">
-        <select name="category" id="categorie-select">
-            <option value="">Toutes les catégories</option>
-            <option value="scientifique">Scientifiques</option>
-            <option value="culturelle">Culturelles</option>
-            <option value="sportive">Sportives</option>
-            <option value="religieuse">Religieuses</option>
-            <option value="humanitaire">Humanitaires</option>
-            <option value="amicale">Amicales</option>
-        </select>
-        <button class="search-button">Rechercher</button>
+      <input
+        type="text"
+        placeholder="Rechercher une association..."
+        class="search-bar"
+      />
+      <select name="category" id="categorie-select">
+        <option value="">Toutes les catégories</option>
+        <option value="scientifique">Scientifiques</option>
+        <option value="culturelle">Culturelles</option>
+        <option value="sportive">Sportives</option>
+        <option value="religieuse">Religieuses</option>
+        <option value="humanitaire">Humanitaires</option>
+        <option value="amicale">Amicales</option>
+        <option value="academique">Académiques</option>
+        <option value="sociale">Sociales</option>
+        <option value="autre">Autres</option>
+      </select>
+      <select name="ufr" id="ufr-select">
+        <option value="">Toutes les UFR</option>
+      </select>
+      <select name="tri" id="tri-select" aria-label="Trier les associations">
+        <option value="">Ordre par défaut</option>
+        <option value="nom-asc">Nom : A à Z</option>
+        <option value="nom-desc">Nom : Z à A</option>
+        <option value="date-desc">Date : plus récente</option>
+        <option value="date-asc">Date : plus ancienne</option>
+        <option value="membres-desc">Membres : plus nombreux</option>
+        <option value="membres-asc">Membres : moins nombreux</option>
+      </select>
+      <button class="search-button">Rechercher</button>
     </div>
 
-    <div>
-        
+    <p id="nombre-resultats" aria-live="polite"></p>
+
+    <div class="association-list">
+      <!-- Les associations seront affichées ici -->
+    </div>
+
+    <div
+      class="create-association"
+      style="text-align: center; margin-top: 20px"
+    >
+      Voulez-vous créer une association ? Cliquez
+      <a href="creer-association.html">ici</a> pour proposer une association.
     </div>
 
     <script src="script.js"></script>
-</body>
+    <script type="module" src="js/associations.js"></script>
+  </body>
+</html>
