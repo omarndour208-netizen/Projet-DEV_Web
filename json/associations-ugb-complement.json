@@ -102,3 +102,31 @@
         "source": "https://ugb.sn/fr/commission-genre-et-equite-cge"
     }
 ]
+{
+  "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
+  "sigle": "ADEECK",
+  "commune": "Koul",
+  "departement": "Tivaoune",
+  "Region": "Thies",
+  "annee": 2020,
+  "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
+  "logo": "ADEECK.png.jpg",
+    "activites": [
+        {
+        "nom": "Rencontres et échanges",
+        "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+        },
+        {
+        "nom": "Soutien académique",
+        "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+        }
+    ],
+    "contact": {
+        "email": "adeeck@gmail.com",
+        "telephone": "+221 78 205 31 21",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/ADEECK",
+            "instagram": "https://www.instagram.com/adeeck"
+        }
+
+}
