@@ -100,71 +100,70 @@
         "reseaux-sociaux": {},
         "logo": "",
         "source": "https://ugb.sn/fr/commission-genre-et-equite-cge"
-    }
+    },
 
     {
-  "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
-  "sigle": "ADEECK",
-  "categorie": "amicale",
-  "commune": "Koul",
-  "departement": "Tivaouane",
-  "region": "Thiès",
-  "annee": 2020,
-  "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
-  "logo": "ADEECK.png.jpg",
-  "activites": [
-    {
-      "nom": "Rencontres et échanges",
-      "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+      "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
+       "sigle": "ADEECK",
+       "categorie": "amicale",
+       "commune": "Koul",
+       "departement": "Tivaouane",
+       "region": "Thiès",
+       "annee": 2014,
+       "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
+       "logo": "ADEECK.png.jpg",
+       "activites": [
+         {
+          "nom": "Rencontres et échanges",
+          "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+         },
+         {
+          "nom": "Soutien académique",
+          "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+         }
+      ],
+         "contact": {
+             "email": "ndiourmoussa02@gmail.com",
+             "telephone": "+221 78 205 31 21",
+             "reseaux-sociaux": "null"
+       }
     },
     {
-      "nom": "Soutien académique",
-      "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+           "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
+           "sigle": "CEMUS",
+           "categorie": "amicale",
+           "commune": "Méckhé",
+           "departement": "Tivaouane",
+           "region": "Thiès",
+           "annee": "2002",
+           "description": "Cercle regroupant les étudiants de Méckhé à l'Université de Saint-Louis.",
+           "logo": "CEMUS.png.jpg",
+           "activites": [
+               {
+                "nom": "Accueil des nouveaux bacheliers",
+                "description": "Accueil et orientation des nouveaux étudiants de Méckhé à l'Université de Saint-Louis."
+               },
+              {
+                "nom": "Soutien académique",
+                "description": "Entraide, tutorat et partage de supports de cours entre les membres."
+              },
+    
+             {
+               "nom": "Rencontres et échanges",
+               "description": "Organisation de rencontres pour renforcer la solidarité entre les membres."
+             }
+           ],
+  
+           "contact": {
+                "email": "",
+                "telephone": "",
+                "reseaux-sociaux": {
+                   "facebook": "",
+                   "instagram": ""
+                }
+           }
     }
-  ],
-  "contact": {
-    "email": "adeeck@gmail.com",
-    "telephone": "+221 78 205 31 21",
-    "reseaux-sociaux": {
-      "facebook": "https://www.facebook.com/ADEECK",
-      "instagram": "https://www.instagram.com/adeeck"
-    }
-  }
-}
-{
-  "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
-  "sigle": "CEMUS",
-  "categorie": "amicale",
-  "commune": "Méckhé",
-  "departement": "Tivaouane",
-  "region": "Thiès",
-  "annee": "",
-  "description": "Cercle regroupant les étudiants de Méckhé à l'Université de Saint-Louis.",
-  "logo": "CEMUS.png",
-  "activites": [
-    {
-      "nom": "Accueil des nouveaux bacheliers",
-      "description": "Accueil et orientation des nouveaux étudiants de Méckhé à l'Université de Saint-Louis."
-    },
-    {
-      "nom": "Soutien académique",
-      "description": "Entraide, tutorat et partage de supports de cours entre les membres."
-    },
-    {
-      "nom": "Rencontres et échanges",
-      "description": "Organisation de rencontres pour renforcer la solidarité entre les membres."
-    }
-  ],
-  "contact": {
-    "email": "",
-    "telephone": "",
-    "reseaux-sociaux": {
-      "facebook": "",
-      "instagram": ""
-    }
-  }
-}
-
+    
 
 ]
 
