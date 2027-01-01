@@ -500,6 +500,34 @@
     "instagram": "https://www.instagram.com/ame-seg"
   },
   "logo": "images/ameseg_logo.jpeg"
+},
+{
+  "id": 19,
+  "nom": "Amicale des Étudiants Ressortissants de la Commune de Saint-Louis",
+  "sigle": "AERCSL",
+  "UFR": null,
+  "description": "Amicale regroupant les étudiants de l'Université Gaston Berger ressortissants de la commune de Saint-Louis.",
+  "categorie": "amicale",
+  "activites": [
+    {
+      "nom": "Accueil et entraide",
+      "description": "Des actions pour accueillir les nouveaux étudiants et soutenir les membres dans leur vie universitaire."
+    },
+    {
+      "nom": "Activités socioculturelles",
+      "description": "Des rencontres culturelles, sportives et citoyennes pour renforcer les liens entre les membres et avec la commune."
+    }
+  ],
+  "date-creation": "2010-01-01",
+  "membres": 250,
+  "email": "aercsl@gmail.com",
+  "telephone": "+221 00 000 00 00",
+  "reseaux-sociaux": {
+    "facebook": "https://example.com/amecrac",
+    "twitter": null,
+    "instagram": "https://example.com/amecrac"
+  },
+  "logo": "images/AERCSL_LOGO.jpeg"
 }
 
 ]
