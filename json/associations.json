@@ -29,8 +29,7 @@
             "twitter": "https://twitter.com/amesat",
             "instagram": "https://www.instagram.com/amesat"
         },
-        "logo": "",
-        "source": "https://www.facebook.com/amicalesat"
+        "logo": "images/amesat.jpg"
     },
     {
         "id": 2,
@@ -58,42 +57,393 @@
             "twitter": "https://twitter.com/amed",
             "instagram": "https://www.instagram.com/amed"
         },
-        "logo": ""
+        "logo": "images/amesjp.jpg"
     },
     {
         "id": 3,
-        "nom": "Amicale des Etudiants de l'UFR de Médecine",
-        "sigle": "AMED",
-        "UFR": "Médecine",
-        "description": "L'amicale des étudiants de l'UFR de Médecine vise à promouvoir la solidarité et le développement professionnel des étudiants en médecine.",
+        "nom": "Amicale des Etudiants de LSH",
+        "sigle": "AMELSH",
+        "UFR": "LSH",
+        "description": "L'amicale des étudiants de l'UFR de LSH vise à promouvoir la solidarité et le développement professionnel des étudiants en sciences humaines et sociales.",
         "categorie": "amicale",
         "activites": [
             {
-                "nom": "Séminaires médicaux",
-                "description": "Des séances d'étude et de discussion sur des questions médicales actuelles."
+                "nom": "Séminaires scientifiques",
+                "description": "Des séances d'étude et de discussion sur des questions scientifiques actuelles."
             },
             {
-                "nom": "Ateliers de pratiques cliniques",
-                "description": "Des sessions pratiques pour améliorer les compétences en pratiques cliniques."
+                "nom": "Ateliers de recherche",
+                "description": "Des sessions pratiques pour améliorer les compétences en recherche."
             }
         ],
         "date-creation": "2023-03-01",
         "membres": 120,
-        "email": "amed@ugb.edu.sn",
+        "email": "amelsh@ugb.edu.sn",
         "telephone": "+221 33 123 45 69",
         "reseaux-sociaux": {
-            "facebook": "https://www.facebook.com/amed",
-            "twitter": "https://twitter.com/amed",
-            "instagram": "https://www.instagram.com/amed"
+            "facebook": "https://www.facebook.com/amelsh",
+            "twitter": "https://twitter.com/amelsh",
+            "instagram": "https://www.instagram.com/amelsh"
         },
-        "logo": ""
+        "logo": "images/amelsh.jpg"
     },
     {
         "id": 4,
         "nom": "Club Informatique UGB",
         "sigle": "CI-UGB",
         "UFR": "Sciences Appliquées et Technologies",
-        "description": ""
+        "description": "Club étudiant de l'UGB consacré à l'informatique, avec des ateliers de programmation et des conférences sur les nouvelles technologies.",
+        "categorie": "scientifique",
+        "activites": [
+            {
+                "nom": "Ateliers de programmation",
+                "description": "Des sessions pratiques pour apprendre et améliorer les compétences en programmation."
+            },
+            {
+                "nom": "Conférences sur les nouvelles technologies",
+                "description": "Des experts viennent partager leurs connaissances sur les dernières avancées technologiques."
+            }
+        ],
+        "date-creation": "2023-04-01",
+        "membres": 60,
+        "email": "ci-ugb@ugb.edu.sn",
+        "telephone": "+221 33 123 45 70",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/ci-ugb",
+            "twitter": "https://twitter.com/ci-ugb",
+            "instagram": "https://www.instagram.com/ci-ugb"
+        },
+        "logo": "images/ci-ugb.jpg"
+    },
+    {
+        "id": 5,
+        "nom": "Association des Étudiants Musulmans de l'UGB",
+        "sigle": "AEMUGB",
+        "UFR": "",
+        "public-concerne": "Étudiants de l'UGB de confession musulmane",
+        "informations-provisoires": true,
+        "description": "Association d'étudiants musulmans de l'Université Gaston Berger. Sa page officielle la présente comme une association à but non lucratif.",
+        "categorie": "religieuse",
+        "activites": [
+            {
+                "nom": "Rencontres de partage",
+                "description": "Temps d'échange et de réflexion proposés aux étudiants."
+            },
+            {
+                "nom": "Actions de solidarité",
+                "description": "Activités d'entraide destinées à la communauté étudiante."
+            }
+        ],
+        "date-creation": "2014-01-01",
+        "membres": 180,
+        "email": "aemugb@example.com",
+        "telephone": "+221 00 000 00 05",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/aemugb"
+        },
+        "logo": "https://scontent.fdkr7-1.fna.fbcdn.net/v/t39.30808-1/887605248_1741608921307105_8748125356166796633_n.avif?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=BOOdmCD49uYQ7kNvwHMs9s0&_nc_oc=AdpxaNebGHhMHrX2xfPvH_mKdTZ8rymW-JgJBKDb-Jv3rRkZhTfVUaX9KVRODiwVvtbxm8hbQe4TAhPHiBZgZ6G4&_nc_zt=24&_nc_ht=scontent.fdkr7-1.fna&_nc_gid=ExiWzX354npN5o7h3ImGhQ&_nc_ss=7b30f&oh=00_AQZqPkLiu-SEcPwlb3R7bECotOvnw9NjPqAtUfSFiR2ASA&oe=6B3A3291"
+    },
+    {
+        "id": 6,
+        "nom": "IPSL - Amicale des élèves ingénieurs",
+        "sigle": "IPSL",
+        "UFR": "IPSL",
+        "informations-provisoires": true,
+        "description": "Amicale des élèves ingénieurs de l'Institut Polytechnique de Saint-Louis, école d'ingénieurs de l'Université Gaston Berger.",
+        "categorie": "scientifique",
+        "activites": [
+            {
+                "nom": "Accueil des nouveaux étudiants",
+                "description": "Activités d'intégration et d'entraide entre élèves ingénieurs."
+            },
+            {
+                "nom": "Rencontres autour des sciences",
+                "description": "Échanges entre étudiants sur les études et les métiers de l'ingénieur."
+            }
+        ],
+        "date-creation": "2011-01-01",
+        "membres": 90,
+        "email": "amicale.ipsl@example.com",
+        "telephone": "+221 00 000 00 06",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/ipsl.ugb.edu"
+        },
+        "logo": "https://scontent.fdkr6-1.fna.fbcdn.net/v/t39.30808-1/830617876_1677763111026520_310996243267881903_n.jpg?stp=dst-jpg_tt6&cstp=mx960x957&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=wH7g9C9dHsYQ7kNvwFm9L24&_nc_oc=AdoVclYxzzS6ZiUWCVGC4J1QcZgOmcYv6C2evGac3y3w8owUdXAfuiMU5vFX9FUihNwzaVL-YhpEpWmu3YK8cNlE&_nc_zt=24&_nc_ht=scontent.fdkr6-1.fna&_nc_gid=NXBn73KeX6Rgm-x-x8muCg&_nc_ss=7b30f&oh=00_AQYOxWtMtyCNFKZ8kK5KEpmQP8iq53_BVhjpevUpNLjo4A&oe=6B3A3872"
+    },
+    {
+        "id": 7,
+        "nom": "Club OHADA UGB",
+        "sigle": "CO-UGB",
+        "UFR": "",
+        "public-concerne": "Étudiants intéressés par le droit des affaires et l'OHADA",
+        "informations-provisoires": true,
+        "description": "Association d'étudiants qui propose des encadrements et des conseils en droit des affaires.",
+        "categorie": "academique",
+        "activites": [
+            {
+                "nom": "Ateliers de droit des affaires",
+                "description": "Séances d'échange et d'apprentissage autour du droit des affaires."
+            },
+            {
+                "nom": "Conférences OHADA",
+                "description": "Rencontres de discussion sur les règles et les pratiques OHADA."
+            }
+        ],
+        "date-creation": "2015-01-01",
+        "membres": 75,
+        "email": "club.ohada.ugb@example.com",
+        "telephone": "+221 00 000 00 07",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/clubohada.ugb"
+        },
+        "logo": "https://scontent.fdkr7-1.fna.fbcdn.net/v/t39.30808-1/905451111_1469144218649972_2760646806068340048_n.avif?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=qKeU9d8hPCAQ7kNvwE2n2Cu&_nc_oc=AdqwNCMuDFnG84fUCHf4DQ7y_IsAI5BlNd57zHOTuK1lJHsBBEam2ehFhM-nx7WnpnDjEpjtGTxtuqCx0CMLBtuY&_nc_zt=24&_nc_ht=scontent.fdkr7-1.fna&_nc_gid=jw8uIgn17S6cZQo8oE74Fg&_nc_ss=7b30f&oh=00_AQY00EFEQCMxTzCT7Awr9cyBJhw0aLW4VXu3_c6NYI4o4A&oe=6B3A5CC8"
+    },
+    {
+        "id": 8,
+        "nom": "Amicale des étudiants de l'UFR CRAC",
+        "sigle": "AMECRAC",
+        "UFR": "CRAC",
+        "informations-provisoires": true,
+        "description": "L'adhésion à l'AMECRAC est ouverte aux étudiants régulièrement inscrits à l'UFR CRAC qui acceptent ses statuts et son règlement intérieur.",
+        "categorie": "amicale",
+        "activites": [
+            {
+                "nom": "Accueil et entraide étudiante",
+                "description": "Moments d'accueil et d'échange entre étudiants de l'UFR CRAC."
+            },
+            {
+                "nom": "Rencontres culturelles",
+                "description": "Activités de découverte et de partage autour des arts et de la culture."
+            }
+        ],
+        "date-creation": "2009-01-01",
+        "membres": 120,
+        "email": "amecrac@example.com",
+        "telephone": "+221 00 000 00 08",
+        "reseaux-sociaux": {
+            "facebook": "https://example.com/amecrac"
+        },
+        "logo": "images/association-logo.jpeg"
+    },
+    {
+        "id": 9,
+        "nom": "Club des étudiants en Métiers des Arts et de la Culture (Jootay MAC)",
+        "sigle": "JMAC",
+        "UFR": "CRAC",
+        "public-concerne": "Étudiants intéressés par les métiers des arts et de la culture",
+        "informations-provisoires": true,
+        "description": "Club des étudiants en Métiers des Arts et de la Culture de l'UFR CRAC.",
+        "categorie": "culturelle",
+        "activites": [
+            {
+                "nom": "Ateliers artistiques",
+                "description": "Activités de pratique et de découverte de différentes formes artistiques."
+            },
+            {
+                "nom": "Présentation de créations étudiantes",
+                "description": "Rencontres où les étudiants peuvent partager leurs projets culturels."
+            }
+        ],
+        "date-creation": "2012-01-01",
+        "membres": 45,
+        "email": "jootay.mac@example.com",
+        "telephone": "+221 00 000 00 09",
+        "reseaux-sociaux": {
+            "facebook": "https://example.com/jootay-mac"
+        },
+        "logo": "images/association-logo.jpeg"
+    },
+    {
+        "id": 10,
+        "nom": "Association des étudiants en situation de handicap de l'UGB",
+        "sigle": "AEH-UGB",
+        "UFR": "",
+        "public-concerne": "Étudiants de l'UGB en situation de handicap",
+        "informations-provisoires": true,
+        "description": "L'UGB indique que des représentants de cette association siègent à sa Commission Genre et Équité.",
+        "categorie": "sociale",
+        "activites": [
+            {
+                "nom": "Actions de sensibilisation",
+                "description": "Échanges pour sensibiliser la communauté étudiante aux questions d'accessibilité et d'inclusion."
+            },
+            {
+                "nom": "Entraide entre étudiants",
+                "description": "Partage d'informations et soutien entre étudiants concernés."
+            }
+        ],
+        "date-creation": "2018-01-01",
+        "membres": 30,
+        "email": "entraide.handicap.ugb@example.com",
+        "telephone": "+221 00 000 00 10",
+        "reseaux-sociaux": {
+            "facebook": "https://example.com/association-handicap-ugb"
+        },
+        "logo": "images/association-logo.jpeg"
+    },
+    {
+        "id": 11,
+        "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
+        "sigle": "ADEECK",
+        "categorie": "amicale",
+        "commune": "Koul",
+        "departement": "Tivaouane",
+        "region": "Thiès",
+        "annee": 2014,
+        "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
+        "logo": "images/ADEECK_LOGO.png.jpg",
+        "activites": [
+            {
+                "nom": "Rencontres et échanges",
+                "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+            },
+            {
+                "nom": "Soutien académique",
+                "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+            }
+        ],
+        "contact": {
+            "email": "ndiourmoussa02@gmail.com",
+            "telephone": "+221 78 205 31 21",
+            "reseaux-sociaux": "null"
+        }
+    },
+    {
+        "id": 12,
+        "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
+        "sigle": "CEMUS",
+        "categorie": "amicale",
+        "commune": "Méckhé",
+        "departement": "Tivaouane",
+        "region": "Thiès",
+        "annee": "2002",
+        "description": "Cercle regroupant les étudiants de Méckhé à l'Université de Saint-Louis.",
+        "logo": "images/CEMUS_LOGO.png.jpg",
+        "activites": [
+            {
+                "nom": "Accueil des nouveaux bacheliers",
+                "description": "Accueil et orientation des nouveaux étudiants de Méckhé à l'Université de Saint-Louis."
+            },
+            {
+                "nom": "Soutien académique",
+                "description": "Entraide, tutorat et partage de supports de cours entre les membres."
+            },
+            {
+                "nom": "Rencontres et échanges",
+                "description": "Organisation de rencontres pour renforcer la solidarité entre les membres."
+            }
+        ],
+        "contact": {
+            "email": "",
+            "telephone": "",
+            "reseaux-sociaux": {
+                "facebook": "",
+                "instagram": ""
+            }
+        }
+    },
+    {
+        "id": 13,
+        "nom ": "Amicale des eleves et etudiants ressortissants de Ndiaganiao /UGB",
+        "sigle": "AEERN/UGB",
+        "categorie": "amicale",
+        "commune": "Ndiaganiao",
+        "departement": "Mbour",
+        "region": "Thiès",
+        "annee": 2014,
+        "membres": 197,
+        "description": "Amicale regroupant les élèves et étudiants ressortissants de Ndiaganiao à l'Université Gaston Berger de Saint-Louis.",
+        "logo": "AEERN_UGB.png.jpg",
+        "activites": [
+            {
+                "nom": "Rencontres et échanges",
+                "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+            },
+            {
+                "nom": "Soutien académique",
+                "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+            }
+        ],
+        "contact": {
+            "email": "aeern.ugb@gmail.com",
+            "telephone": "+221 76 744 53 75"
+        }
+    },
+    {
+        "id": 14,
+        "nom": "Amicale des étudiants de l'UFR LSH",
+        "sigle": "AME-LSH",
+        "categorie": "amicale",
+        "commune": "Saint-Louis",
+        "departement": "Saint-Louis",
+        "region": "Saint-Louis",
+        "annee": null,
+        "membres": null,
+        "description": "Amicale regroupant les étudiants de l'UFR LSH à l'Université Gaston Berger de Saint-Louis.",
+        "logo": "AME_LSH.png.jpg",
+        "activites": [
+            {
+                "nom": "Rencontres et échanges",
+                "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+            },
+            {
+                "nom": "Soutien académique",
+                "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+            }
+        ],
+        "contact": {
+            "email": "ames.lsh@gmail.com",
+            "telephone": "+221 76 744 53 76"
+        }
+    },
+    {
+        "id": 15,
+        "nom": "Coordination des Etudiants de Saint-Louis",
+        "sigle": "CESL",
+        "categorie": "coordination",
+        "commune": "Saint-Louis",
+        "departement": "Saint-Louis",
+        "region": "Saint-Louis",
+        "annee": null,
+        "membres": null,
+        "description": "Coordination regroupant les étudiants de Saint-Louis à l'Université Gaston Berger de Saint-Louis.",
+        "logo": "cesl.jpg",
+        "activites": [
+            {
+                "nom": "Revendications et plaidoyer",
+                "description": "Organisation de campagnes de revendications et de plaidoyer pour les droits des étudiants."
+            },
+            {
+                "nom": "Rencontres et échanges",
+                "description": "Faire des recontres entre les etudiants et les coordinnateurs pour regler les problemes de la vie etudiante"
+            }
+        ],
+        "contact": {
+            "nom": "President de seance",
+            "telephone": "+221 77 134 50 28"
+        }
+    },
+    {
+        "id": 16,
+        "nom": "Amicale des étudiants de l'UFR des Sciences agronomiques de l'UGB",
+        "sigle": "AMESATA",
+        "categorie": "amicale",
+        "annee": null,
+        "membres": null,
+        "description": "Amicale regroupant les étudiants de l'UFR des Sciences agronomiques de l'UGB à l'Université Gaston Berger de Saint-Louis.",
+        "logo": "AMESATA.png.jpg",
+        "activites": [
+            {
+                "nom": "competions entres les departements",
+                "description": "Organisation de competions entres les departements pour renforcer les liens communautaires."
+            },
+            {
+                "nom": "Soutien académique",
+                "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+            }
+        ],
+        "contact": {
+            "email": "amesata@gmail.com"
+        }
     }
-
 ]

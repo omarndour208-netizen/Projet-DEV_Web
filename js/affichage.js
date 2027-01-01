@@ -65,6 +65,15 @@ export function creerCarteAssociation(association, afficherBoutonRetirer) {
         statut.className = "association-status";
     }
 
+    if (association["informations-provisoires"]) {
+        const noteProvisoire = ajouterTexte(
+            informations,
+            "p",
+            "Données fictives à vérifier"
+        );
+        noteProvisoire.className = "association-status";
+    }
+
     carte.appendChild(informations);
 
     const actions = document.createElement("div");
@@ -243,8 +252,25 @@ export async function afficherDetailsAssociation() {
             statut.className = "association-status";
         }
 
+        if (association["informations-provisoires"]) {
+            const noteProvisoire = ajouterTexte(
+                conteneur,
+                "p",
+                "Données fictives à vérifier avant publication"
+            );
+            noteProvisoire.className = "association-status";
+        }
+
         if (association.UFR) {
             ajouterTexte(conteneur, "p", "UFR : " + association.UFR);
+        }
+
+        if (association["public-concerne"]) {
+            ajouterTexte(
+                conteneur,
+                "p",
+                "Public concerné : " + association["public-concerne"]
+            );
         }
 
         if (association.categorie) {
@@ -332,21 +358,6 @@ export async function afficherDetailsAssociation() {
         if (nombreReseaux > 0) {
             ajouterTexte(conteneur, "p", "Réseaux sociaux :");
             conteneur.appendChild(listeReseaux);
-        }
-
-        // On indique d'où viennent les informations de cette fiche.
-        if (association.source) {
-            const texteSource = ajouterTexte(
-                conteneur,
-                "p",
-                "Source des informations : "
-            );
-            const lienSource = document.createElement("a");
-            lienSource.href = association.source;
-            lienSource.target = "_blank";
-            lienSource.rel = "noopener noreferrer";
-            lienSource.textContent = "Consulter la source";
-            texteSource.appendChild(lienSource);
         }
     } catch (erreur) {
         console.error("Erreur lors du chargement des détails :", erreur);

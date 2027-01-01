@@ -31,11 +31,10 @@ d'enregistrer des favoris et de proposer une nouvelle association.
 - Proposer une association avec vérification des champs obligatoires, du
   format de l'e-mail et du téléphone, de la longueur de la description et de
   l'unicité du sigle.
-- Afficher les sources lorsqu'elles sont renseignées dans une fiche.
 
 ## Lancer le projet
 
-Le site charge les fichiers JSON avec `fetch` et utilise des modules JavaScript.
+Le site charge le fichier JSON avec `fetch` et utilise des modules JavaScript.
 Il faut donc le lancer avec un serveur local. **Ne pas ouvrir `index.html` en
 double-cliquant dessus** : l'adresse commencerait par `file://` et les données
 ne pourraient pas être chargées correctement.
@@ -79,9 +78,7 @@ Projet_Dev_Web/
 │   ├── recherche.js               Recherche, filtres et tri
 │   └── formulaire.js              Validation et enregistrement du formulaire
 ├── json/
-│   ├── associations.json         Fiches principales
-│   └── associations-ugb-complement.json
-│                                   Fiches supplémentaires et leurs sources
+│   └── associations.json         Toutes les fiches des associations
 └── images/
     └── association-logo.jpeg     Image affichée si un logo ne se charge pas
 ```
@@ -92,7 +89,7 @@ Projet_Dev_Web/
   actuellement ouverte.
 - **`js/associations.js`** démarre les fonctions de l'annuaire quand la page
   est prête. Il sert de point d'entrée.
-- **`js/donnees.js`** charge les deux fichiers JSON et lit ou enregistre les
+- **`js/donnees.js`** charge le fichier JSON et lit ou enregistre les
   favoris et propositions dans le navigateur.
 - **`js/affichage.js`** crée les cartes, les fiches détaillées et la page des
   favoris.
@@ -113,22 +110,18 @@ correspond à leur responsabilité aide à retrouver et modifier le code.
    formulaire. Chaque fonction vérifie d'abord si les éléments HTML dont elle a
    besoin sont présents : par exemple, le formulaire n'est initialisé que sur
    `creer-association.html`.
-4. `js/donnees.js` lit les deux JSON et ajoute les propositions conservées dans
+4. `js/donnees.js` lit le JSON et ajoute les propositions conservées dans
    le navigateur.
 5. Les autres modules affichent les données ou permettent de les modifier.
 
 La fiche détaillée est ouverte avec l'identifiant de l'association dans
 l'adresse, par exemple `association-details.html?id=7`.
 
-## Fichiers de données
+## Fichier de données
 
-Les deux fichiers JSON contiennent chacun un tableau d'associations. Le site les
-combine au chargement :
-
-- `json/associations.json` contient les fiches principales déjà présentes dans
-  le projet.
-- `json/associations-ugb-complement.json` contient des fiches complémentaires
-  recueillies à partir de sources publiques.
+Toutes les fiches sont réunies dans un seul tableau JSON :
+`json/associations.json`. Le site lit ce fichier au chargement, puis ajoute à
+l'affichage les propositions sauvegardées dans le navigateur.
 
 Une fiche peut contenir les propriétés suivantes :
 
@@ -138,6 +131,8 @@ Une fiche peut contenir les propriétés suivantes :
 | `nom` | Nom de l'association |
 | `sigle` | Sigle; utiliser une chaîne vide s'il n'est pas connu |
 | `UFR` | UFR ou structure liée à l'association |
+| `public-concerne` | Public visé, notamment lorsque l'UFR n'est pas connue |
+| `informations-provisoires` | `true` si la fiche contient des exemples fictifs à remplacer |
 | `description` | Courte présentation |
 | `categorie` | Valeur de catégorie, par exemple `culturelle` |
 | `activites` | Liste d'activités, chacune avec `nom` et `description` |
@@ -146,7 +141,6 @@ Une fiche peut contenir les propriétés suivantes :
 | `email`, `telephone` | Coordonnées, ou chaîne vide si inconnues |
 | `reseaux-sociaux` | Liens vers les réseaux sociaux |
 | `logo` | Adresse d'une image, ou chaîne vide pour utiliser l'image de remplacement |
-| `source` | Adresse de la source utilisée pour vérifier la fiche |
 
 Exemple de structure (remplacer les exemples par des informations vérifiées) :
 
@@ -164,32 +158,33 @@ Exemple de structure (remplacer les exemples par des informations vérifiées) :
   "email": "",
   "telephone": "",
   "reseaux-sociaux": {},
-  "logo": "",
-  "source": "https://exemple.org/source"
+  "logo": ""
 }
 ```
 
 Le fichier JSON doit rester valide : utiliser des guillemets doubles autour des
 noms de propriétés et des textes, séparer les éléments avec des virgules et ne
-pas ajouter de commentaires dans le JSON. Les identifiants doivent être uniques
-entre les deux fichiers. Les informations inconnues doivent rester vides ou à
-`null` au lieu d'être inventées.
+pas ajouter de commentaires dans le JSON. Chaque identifiant doit être unique.
+Les informations inconnues peuvent rester vides ou à `null`.
 
-Les fiches principales existaient avant les ajouts complémentaires. La fiche du
-Club Informatique UGB est incomplète et certaines informations des anciennes
-fiches restent à confirmer. Les liens directs vers des images Facebook peuvent
-expirer; le site affiche alors `images/association-logo.jpeg`.
+La fiche du Club Informatique UGB et certaines informations d'autres fiches
+restent à confirmer. Les liens directs vers des images Facebook peuvent expirer;
+le site affiche alors `images/association-logo.jpeg`.
+
+Les fiches marquées `"informations-provisoires": true` contiennent des données
+inventées pour servir d'exemples. L'annuaire les signale comme fictives; remplace
+ces valeurs par des informations confirmées avant de présenter ou publier le
+projet.
 
 ## Ajouter ou modifier une association
 
 Pour ajouter une fiche directement à l'annuaire :
 
-1. Choisir le fichier JSON principal ou complémentaire.
+1. Ouvrir `json/associations.json`.
 2. Ajouter un nouvel objet dans le tableau.
 3. Vérifier que son `id` n'est utilisé par aucune autre fiche.
-4. Ajouter une source fiable dans `source`.
-5. Laisser à `null` ou vide toute information qui n'a pas été vérifiée.
-6. Vérifier que le fichier est du JSON valide et recharger l'accueil.
+4. Laisser à `null` ou vide toute information qui n'a pas été vérifiée.
+5. Vérifier que le fichier est du JSON valide et recharger l'accueil.
 
 Les fiches entrées par le formulaire ne modifient pas les fichiers JSON. Elles
 sont visibles uniquement dans le navigateur où elles ont été proposées.
@@ -239,7 +234,7 @@ concernées. Liste de vérification suggérée :
 ## Dépannage
 
 - **La liste est vide ou un message d'erreur s'affiche :** vérifier que le
-  serveur local est lancé depuis le dossier racine et que les deux fichiers
+  serveur local est lancé depuis le dossier racine et que les fichiers
   JSON existent dans `json/`.
 - **Le navigateur affiche une erreur de module ou de sécurité :** utiliser
   l'adresse `http://localhost:8000` fournie par le serveur, pas une adresse

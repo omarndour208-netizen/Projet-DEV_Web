@@ -3,7 +3,7 @@
 // Nom utilisé pour enregistrer les propositions dans le navigateur.
 const CLE_PROPOSITIONS = "associationsProposees";
 
-// Cette fonction lit les associations dans les deux fichiers JSON.
+// Cette fonction lit les associations dans le fichier JSON.
 // Elle ajoute aussi les propositions enregistrées dans ce navigateur.
 export async function chargerDonneesAssociations() {
     const reponse = await fetch("./json/associations.json");
@@ -13,21 +13,7 @@ export async function chargerDonneesAssociations() {
     }
 
     const associations = await reponse.json();
-    const reponseComplement = await fetch(
-        "./json/associations-ugb-complement.json"
-    );
-
-    if (!reponseComplement.ok) {
-        throw new Error("Impossible de charger le fichier complémentaire.");
-    }
-
-    const associationsComplementaires = await reponseComplement.json();
     const propositions = obtenirPropositions();
-
-    // On ajoute les associations du deuxième fichier JSON.
-    for (let i = 0; i < associationsComplementaires.length; i++) {
-        associations.push(associationsComplementaires[i]);
-    }
 
     // On ajoute les propositions enregistrées dans le navigateur.
     for (let i = 0; i < propositions.length; i++) {
