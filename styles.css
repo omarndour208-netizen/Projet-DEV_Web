@@ -239,3 +239,51 @@ button:hover {
         width: 100%;
     }
 }
+/* PRESENTATION DE L'EQUIPE */
+
+.equipe {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.equipe h2 {
+    color: #b94b2c;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.equipe-description {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.equipe-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.membre {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.membre img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.membre h3 {
+    color: #333;
+    margin-top: 15px;
+}
+
+.membre p {
+    color: #666;
+}

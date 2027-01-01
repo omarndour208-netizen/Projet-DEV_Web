@@ -285,13 +285,10 @@
         "id": 11,
         "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
         "sigle": "ADEECK",
+        "UFR": "",
+        "public-concerne": "Élèves et étudiants de la commune de Koul",
         "categorie": "amicale",
-        "commune": "Koul",
-        "departement": "Tivaouane",
-        "region": "Thiès",
-        "annee": 2014,
         "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
-        "logo": "images/ADEECK_LOGO.png.jpg",
         "activites": [
             {
                 "nom": "Rencontres et échanges",
@@ -302,23 +299,23 @@
                 "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
             }
         ],
-        "contact": {
-            "email": "ndiourmoussa02@gmail.com",
-            "telephone": "+221 78 205 31 21",
-            "reseaux-sociaux": "null"
-        }
+        "date-creation": "2011-01-01",
+        "membres":30,
+        "email": "adeek@example.com",
+        "telephone": "+221 76 744 53 74",
+        "reseaux-sociaux": {
+                "facebook": "https://www.facebook.com/adeeck",
+                "instagram": "https://www.instagram.com/adeeck",
+                "tiktok": "https://www.tiktok.com/@adeeck"
+            },
+        "logo": "images/ADEECK_LOGO.jpeg"
     },
     {
         "id": 12,
         "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
         "sigle": "CEMUS",
         "categorie": "amicale",
-        "commune": "Méckhé",
-        "departement": "Tivaouane",
-        "region": "Thiès",
-        "annee": "2002",
         "description": "Cercle regroupant les étudiants de Méckhé à l'Université de Saint-Louis.",
-        "logo": "images/CEMUS_LOGO.png.jpg",
         "activites": [
             {
                 "nom": "Accueil des nouveaux bacheliers",
@@ -333,14 +330,16 @@
                 "description": "Organisation de rencontres pour renforcer la solidarité entre les membres."
             }
         ],
-        "contact": {
-            "email": "",
-            "telephone": "",
-            "reseaux-sociaux": {
-                "facebook": "",
-                "instagram": ""
-            }
-        }
+        "date-creation": "2003-11-11",
+        "membres": 150,
+        "email": "cemus@example.com",
+        "telephone": "+221 00 000 00 11",
+        "reseaux-sociaux": {
+                "facebook": "https://www.facebook.com/cemus",
+                "instagram": "https://www.instagram.com/cemus",
+                "twitter": "https://twitter.com/cemus"
+            },
+        "logo" : "images/CEMUS_LOGO.jpeg"
     },
     {
         "id": 13,
@@ -445,5 +444,62 @@
         "contact": {
             "email": "amesata@gmail.com"
         }
+    },
+    {
+    "id": 17,
+    "nom": "UGB English Club",
+    "sigle": "UGB-EC",
+    "UFR": "LSH",
+    "description": "Club étudiant de l'Université Gaston Berger consacré à la pratique et à la promotion de la langue anglaise. Devise : « Embody Excellence, Be a Reference and Make the Difference ».",
+    "categorie": "linguistique",
+    "activites": [
+        {
+            "nom": "Ateliers de conversation",
+            "description": "Des sessions pour pratiquer l'anglais à l'oral et gagner en aisance."
+        },
+        {
+            "nom": "Débats et prises de parole",
+            "description": "Des débats et des exposés en anglais pour développer l'art oratoire."
+        }
+    ],
+    "date-creation": "2015-09-01",
+    "membres": 200,
+    "email": "ugbec@gmail.com",
+    "telephone": "+221 00 000 00 12",
+    "reseaux-sociaux": {
+        "facebook": "https://www.facebook.com/ugbenglishclub",
+        "twitter": "https://twitter.com/ugbenglishclub",
+        "instagram": "https://www.instagram.com/ugbenglishclub"
+    },
+    "logo": "images/english_logo.jpeg"
+},
+{
+  "id": 18,
+  "nom": "Amicale des Étudiants de l'UFR SEG",
+  "sigle": "AME-SEG",
+  "UFR": "Sciences Économiques et de Gestion",
+  "description": "Amicale des étudiants de l'UFR de Sciences Économiques et de Gestion de l'Université Gaston Berger.",
+  "categorie": "amicale",
+  "activites": [
+    {
+      "nom": "Accueil et intégration",
+      "description": "Des actions pour accueillir et orienter les nouveaux étudiants de l'UFR."
+    },
+    {
+      "nom": "Conférences en économie et gestion",
+      "description": "Des rencontres avec des professionnels et des enseignants sur des thèmes économiques et financiers."
     }
+  ],
+  "date-creation": "2009-01-01",
+  "membres": 500,
+  "email": "ame-seg@gmail.com",
+  "telephone": "+221 00 000 00 00",
+  "reseaux-sociaux": {
+    "facebook": "https://www.facebook.com/ame-seg",
+    "twitter": "https://twitter.com/ame-seg",
+    "instagram": "https://www.instagram.com/ame-seg"
+  },
+  "logo": "images/ameseg_logo.jpeg"
+}
+
 ]
