@@ -103,6 +103,7 @@
     },
 
     {
+        "id": 11,
       "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
        "sigle": "ADEECK",
        "categorie": "amicale",
@@ -128,7 +129,8 @@
              "reseaux-sociaux": "null"
        }
     },
-    {
+    {      
+           "id": 12,
            "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
            "sigle": "CEMUS",
            "categorie": "amicale",
@@ -162,8 +164,113 @@
                    "instagram": ""
                 }
            }
-    }
     
+    
+        },
+         
+{      
+"id": 13,   
+"nom ": "Amicale des eleves et etudiants ressortissants de Ndiaganiao /UGB",
+"sigle": "AEERN/UGB",
+"categorie": "amicale",
+"commune": "Ndiaganiao",
+"departement": "Mbour",
+"region": "Thiès",
+"annee": 2014,
+"membres": 197,
+"description": "Amicale regroupant les élèves et étudiants ressortissants de Ndiaganiao à l'Université Gaston Berger de Saint-Louis.",
+"logo": "AEERN_UGB.png.jpg",
+"activites": [
+    {
+        "nom": "Rencontres et échanges",
+        "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+    },
+    {
+        "nom": "Soutien académique",
+        "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+    }
+],
+"contact": {
+    "email": "aeern.ugb@gmail.com",
+    "telephone": "+221 76 744 53 75"
+}
+},
+{
+  "id": 14,
+  "nom":"Amicale des étudiants de l'UFR LSH",
+  "sigle":"AME-LSH",
+  "categorie": "amicale",
+  "commune": "Saint-Louis",
+  "departement": "Saint-Louis",
+  "region": "Saint-Louis",
+  "annee": null,
+  "membres":null,
+  "description": "Amicale regroupant les étudiants de l'UFR LSH à l'Université Gaston Berger de Saint-Louis.",
+  "logo": "AME_LSH.png.jpg",
+  "activites": [
+    {
+      "nom": "Rencontres et échanges",
+      "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
+    },
+    {
+      "nom": "Soutien académique",
+      "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+    }
+  ],
+  "contact": {
+    "email": "ames.lsh@gmail.com",
+    "telephone": "+221 76 744 53 76"
+  }
+},
+{
+    "id":15,
+    "nom":"Coordination des Etudiants de Saint-Louis",
+    "sigle":"CESL",
+    "categorie": "coordination",
+    "commune": "Saint-Louis",
+    "departement": "Saint-Louis",
+    "region": "Saint-Louis",
+    "annee": null,
+    "membres": null,
+    "description": "Coordination regroupant les étudiants de Saint-Louis à l'Université Gaston Berger de Saint-Louis.",
+    "logo": "CESL.png.jpg",
+    "activites": [
+       {
+        "nom":"Revendications et plaidoyer",
+        "description":"Organisation de campagnes de revendications et de plaidoyer pour les droits des étudiants."
+       },
+       {
+        "nom":"Rencontres et échanges",
+        "description": "Faire des recontres entre les etudiants et les coordinnateurs pour regler les problemes de la vie etudiante"
+       }
+    ],
+    "contact": {
+        "nom":"President de seance",
+        "telephone":"+221 77 134 50 28"
+    }
+},
+{
+    "id":16,
+    "nom":"Amicale des étudiants de l'UFR des Sciences agronomiques de l'UGB",
+    "sigle":"AMESATA",
+    "categorie": "amicale",
+    "annee": null,
+    "membres": null,
+    "description": "Amicale regroupant les étudiants de l'UFR des Sciences agronomiques de l'UGB à l'Université Gaston Berger de Saint-Louis.",
+    "logo": "AMESATA.png.jpg",
+    "activites": [
+        {
+           "nom":"competions entres les departements",
+           "description":"Organisation de competions entres les departements pour renforcer les liens communautaires."
+        },
+        {
+            "nom": "Soutien académique",
+            "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
+        }
+    ],
+    "contact": {
+        "email": "amesata@gmail.com"      
+}
+}
 
 ]
-
