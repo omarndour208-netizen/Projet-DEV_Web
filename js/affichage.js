@@ -29,6 +29,7 @@ function ajouterLogoAssociation(parent, association) {
     });
 
     parent.appendChild(image);
+    return image;
 }
 
 // Cette fonction crée et retourne une carte pour une association.
@@ -196,8 +197,23 @@ function ajouterLien(liste, nom, adresse, texte) {
     const lien = document.createElement("a");
     lien.href = adresse;
     lien.textContent = texte;
+
+    if (adresse.indexOf("https://") === 0 || adresse.indexOf("http://") === 0) {
+        lien.target = "_blank";
+        lien.rel = "noopener noreferrer";
+    }
+
     ligne.appendChild(lien);
 
+    liste.appendChild(ligne);
+}
+
+// Cette fonction ajoute un renseignement dans la liste des informations.
+function ajouterInformation(liste, nom, valeur) {
+    const ligne = document.createElement("div");
+    ligne.className = "detail-fact";
+    ajouterTexte(ligne, "dt", nom);
+    ajouterTexte(ligne, "dd", valeur);
     liste.appendChild(ligne);
 }
 
@@ -213,8 +229,10 @@ export async function afficherDetailsAssociation() {
     const parametres = new URLSearchParams(window.location.search);
     const idAssociation = Number(parametres.get("id"));
 
-    if (idAssociation === 0) {
+    if (!Number.isInteger(idAssociation) || idAssociation < 1) {
         ajouterMessage(conteneur, "Association introuvable.");
+        conteneur.classList.add("detail-error");
+        conteneur.setAttribute("aria-busy", "false");
         return;
     }
 
@@ -230,178 +248,250 @@ export async function afficherDetailsAssociation() {
 
         if (associationTrouvee === null) {
             ajouterMessage(conteneur, "Association introuvable.");
+            conteneur.classList.add("detail-error");
+            conteneur.setAttribute("aria-busy", "false");
             return;
         }
 
         const association = associationTrouvee;
         conteneur.textContent = "";
+        conteneur.setAttribute("aria-busy", "false");
+        document.title =
+            (association.nom || "Détails de l'association") +
+            " - UGB Associations";
 
-        ajouterLogoAssociation(conteneur, association);
+        const lienRetour = document.createElement("a");
+        lienRetour.className = "detail-back-link";
+        lienRetour.href = "index.html";
+        lienRetour.textContent = "← Retour à l'annuaire";
+        conteneur.appendChild(lienRetour);
 
-        if (association["date-creation"]) {
-            ajouterTexte(
-                conteneur,
-                "p",
-                "Date de création : " + association["date-creation"]
+        const entete = document.createElement("section");
+        entete.className = "detail-hero";
+        ajouterLogoAssociation(entete, association);
+
+        const introduction = document.createElement("div");
+        introduction.className = "detail-hero-info";
+
+        if (association.categorie) {
+            const categorie = ajouterTexte(
+                introduction,
+                "span",
+                association.categorie
             );
-        }
-
-        ajouterTexte(
-            conteneur,
-            "h1",
-            (association.nom || "Association") +
-                " (" +
-                (association.sigle || "-") +
-                ")"
-        );
-
-        if (association.statut) {
-            const statut = ajouterTexte(conteneur, "p", association.statut);
-            statut.className = "association-status";
+            categorie.className = "detail-badge";
         }
 
         if (association["type-organisme"]) {
-            ajouterTexte(
-                conteneur,
-                "p",
-                "Type : " + association["type-organisme"]
+            const typeOrganisme = ajouterTexte(
+                introduction,
+                "span",
+                association["type-organisme"]
             );
+            typeOrganisme.className = "detail-badge detail-badge-muted";
+        }
+
+        ajouterTexte(
+            introduction,
+            "h1",
+            association.nom || "Association sans nom"
+        );
+
+        if (association.sigle) {
+            const sigle = ajouterTexte(introduction, "p", association.sigle);
+            sigle.className = "detail-acronym";
+        }
+
+        if (association.statut) {
+            const statut = ajouterTexte(introduction, "p", association.statut);
+            statut.className = "association-status";
         }
 
         if (association["informations-provisoires"]) {
             const noteProvisoire = ajouterTexte(
-                conteneur,
+                introduction,
                 "p",
                 "Données fictives à vérifier avant publication"
             );
             noteProvisoire.className = "association-status";
         }
 
-        if (association.UFR) {
-            ajouterTexte(conteneur, "p", "UFR : " + association.UFR);
-        }
+        entete.appendChild(introduction);
+        conteneur.appendChild(entete);
 
-        if (association.commune || association.departement || association.region) {
-            const lieux = [];
-
-            if (association.commune) {
-                lieux.push("Commune : " + association.commune);
-            }
-
-            if (association.departement) {
-                lieux.push("Département : " + association.departement);
-            }
-
-            if (association.region) {
-                lieux.push("Région : " + association.region);
-            }
-
-            ajouterTexte(conteneur, "p", lieux.join(" | "));
-        }
-
-        if (association["public-concerne"]) {
-            ajouterTexte(
-                conteneur,
-                "p",
-                "Public concerné : " + association["public-concerne"]
-            );
-        }
-
-        if (association.categorie) {
-            ajouterTexte(
-                conteneur,
-                "p",
-                "Catégorie : " + association.categorie
-            );
-        }
-
-        if (association.membres) {
-            ajouterTexte(
-                conteneur,
-                "p",
-                "Nombre de membres : " + association.membres
-            );
-        }
-
+        const resume = document.createElement("section");
+        resume.className = "detail-panel";
+        ajouterTexte(resume, "h2", "Présentation");
         ajouterTexte(
-            conteneur,
+            resume,
             "p",
             association.description || "Aucune description disponible."
         );
+        conteneur.appendChild(resume);
+
+        const sectionInformations = document.createElement("section");
+        sectionInformations.className = "detail-panel";
+        ajouterTexte(sectionInformations, "h2", "Informations");
+        const listeInformations = document.createElement("dl");
+        listeInformations.className = "detail-facts";
+
+        if (association.UFR) {
+            ajouterInformation(listeInformations, "UFR", association.UFR);
+        }
+
+        if (association["public-concerne"]) {
+            ajouterInformation(
+                listeInformations,
+                "Public concerné",
+                association["public-concerne"]
+            );
+        }
+
+        if (association.commune || association.departement || association.region) {
+            let localisation = "";
+
+            if (association.commune) {
+                localisation = "Commune : " + association.commune;
+            }
+
+            if (association.departement) {
+                if (localisation !== "") {
+                    localisation += " · ";
+                }
+                localisation += "Département : " + association.departement;
+            }
+
+            if (association.region) {
+                if (localisation !== "") {
+                    localisation += " · ";
+                }
+                localisation += "Région : " + association.region;
+            }
+
+            ajouterInformation(
+                listeInformations,
+                "Localisation",
+                localisation
+            );
+        }
+
+        if (association["date-creation"] || association.annee) {
+            ajouterInformation(
+                listeInformations,
+                "Date de création",
+                association["date-creation"] || association.annee
+            );
+        }
+
+        if (association.membres !== null && association.membres !== undefined) {
+            ajouterInformation(
+                listeInformations,
+                "Nombre de membres",
+                association.membres
+            );
+        }
+
+        const contact = association.contact || {};
+        if (contact.nom) {
+            ajouterInformation(listeInformations, "Contact", contact.nom);
+        }
+
+        if (listeInformations.children.length > 0) {
+            sectionInformations.appendChild(listeInformations);
+            conteneur.appendChild(sectionInformations);
+        }
 
         // On ajoute les activités, si l'association en possède.
         if (Array.isArray(association.activites) && association.activites.length > 0) {
-            ajouterTexte(conteneur, "h2", "Activités");
+            const sectionActivites = document.createElement("section");
+            sectionActivites.className = "detail-panel";
+            ajouterTexte(sectionActivites, "h2", "Activités");
             const listeActivites = document.createElement("ul");
+            listeActivites.className = "detail-activities";
 
             for (let i = 0; i < association.activites.length; i++) {
                 const activite = association.activites[i];
+                const elementActivite = document.createElement("li");
                 ajouterTexte(
-                    listeActivites,
-                    "li",
-                    activite.nom + " : " + activite.description
+                    elementActivite,
+                    "h3",
+                    activite.nom || "Activité"
                 );
+
+                if (activite.description) {
+                    ajouterTexte(elementActivite, "p", activite.description);
+                }
+
+                listeActivites.appendChild(elementActivite);
             }
 
-            conteneur.appendChild(listeActivites);
+            sectionActivites.appendChild(listeActivites);
+            conteneur.appendChild(sectionActivites);
         }
 
-        const listeContacts = document.createElement("ul");
-        let nombreContacts = 0;
+        const listeLiens = document.createElement("ul");
+        listeLiens.className = "detail-links";
+        let nombreLiens = 0;
+        const email = association.email || contact.email;
+        const telephone = association.telephone || contact.telephone;
 
-        if (association.email) {
+        if (email) {
             ajouterLien(
-                listeContacts,
+                listeLiens,
                 "E-mail",
-                "mailto:" + association.email,
-                association.email
+                "mailto:" + email,
+                email
             );
-            nombreContacts++;
+            nombreLiens++;
         }
 
-        if (association.telephone) {
+        if (telephone) {
             ajouterLien(
-                listeContacts,
+                listeLiens,
                 "Téléphone",
-                "tel:" + association.telephone,
-                association.telephone
+                "tel:" + telephone,
+                telephone
             );
-            nombreContacts++;
+            nombreLiens++;
         }
 
-        if (nombreContacts > 0) {
-            ajouterTexte(conteneur, "p", "Contact :");
-            conteneur.appendChild(listeContacts);
+        // On accepte les réseaux sociaux rangés dans les deux formats du JSON.
+        let reseauxSociaux = association["reseaux-sociaux"];
+        if (
+            !reseauxSociaux ||
+            typeof reseauxSociaux !== "object" ||
+            Object.keys(reseauxSociaux).length === 0
+        ) {
+            reseauxSociaux = contact["reseaux-sociaux"];
         }
 
-        // On affiche les réseaux sociaux s'ils existent dans le fichier JSON.
-        const reseauxSociaux = association["reseaux-sociaux"] || {};
-        const listeReseaux = document.createElement("ul");
-        let nombreReseaux = 0;
+        if (reseauxSociaux && typeof reseauxSociaux === "object") {
+            for (const nomReseau in reseauxSociaux) {
+                const adresse = reseauxSociaux[nomReseau];
 
-        for (const nomReseau in reseauxSociaux) {
-            ajouterLien(
-                listeReseaux,
-                nomReseau,
-                reseauxSociaux[nomReseau],
-                reseauxSociaux[nomReseau]
-            );
-            nombreReseaux++;
-        }
-
-        if (nombreReseaux > 0) {
-            ajouterTexte(conteneur, "p", "Réseaux sociaux :");
-            conteneur.appendChild(listeReseaux);
+                if (typeof adresse === "string" && adresse !== "") {
+                    ajouterLien(listeLiens, nomReseau, adresse, nomReseau);
+                    nombreLiens++;
+                }
+            }
         }
 
         if (association["site-web"]) {
-            ajouterTexte(conteneur, "p", "Site officiel :");
-            const lienSite = document.createElement("a");
-            lienSite.href = association["site-web"];
-            lienSite.target = "_blank";
-            lienSite.rel = "noopener noreferrer";
-            lienSite.textContent = "Consulter le site de l'UGB";
-            conteneur.appendChild(lienSite);
+            ajouterLien(
+                listeLiens,
+                "Site officiel",
+                association["site-web"],
+                "Consulter le site officiel"
+            );
+            nombreLiens++;
+        }
+
+        if (nombreLiens > 0) {
+            const sectionContact = document.createElement("section");
+            sectionContact.className = "detail-panel";
+            ajouterTexte(sectionContact, "h2", "Contact et liens");
+            sectionContact.appendChild(listeLiens);
+            conteneur.appendChild(sectionContact);
         }
     } catch (erreur) {
         console.error("Erreur lors du chargement des détails :", erreur);
@@ -409,5 +499,7 @@ export async function afficherDetailsAssociation() {
             conteneur,
             "Impossible de charger les détails de l'association."
         );
+        conteneur.classList.add("detail-error");
+        conteneur.setAttribute("aria-busy", "false");
     }
 }
