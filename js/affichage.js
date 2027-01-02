@@ -50,6 +50,14 @@ export function creerCarteAssociation(association, afficherBoutonRetirer) {
         ajouterTexte(informations, "p", association.sigle);
     }
 
+    if (association["type-organisme"]) {
+        ajouterTexte(
+            informations,
+            "p",
+            "Type : " + association["type-organisme"]
+        );
+    }
+
     ajouterTexte(
         informations,
         "p",
@@ -252,6 +260,14 @@ export async function afficherDetailsAssociation() {
             statut.className = "association-status";
         }
 
+        if (association["type-organisme"]) {
+            ajouterTexte(
+                conteneur,
+                "p",
+                "Type : " + association["type-organisme"]
+            );
+        }
+
         if (association["informations-provisoires"]) {
             const noteProvisoire = ajouterTexte(
                 conteneur,
@@ -263,6 +279,24 @@ export async function afficherDetailsAssociation() {
 
         if (association.UFR) {
             ajouterTexte(conteneur, "p", "UFR : " + association.UFR);
+        }
+
+        if (association.commune || association.departement || association.region) {
+            const lieux = [];
+
+            if (association.commune) {
+                lieux.push("Commune : " + association.commune);
+            }
+
+            if (association.departement) {
+                lieux.push("Département : " + association.departement);
+            }
+
+            if (association.region) {
+                lieux.push("Région : " + association.region);
+            }
+
+            ajouterTexte(conteneur, "p", lieux.join(" | "));
         }
 
         if (association["public-concerne"]) {
@@ -358,6 +392,16 @@ export async function afficherDetailsAssociation() {
         if (nombreReseaux > 0) {
             ajouterTexte(conteneur, "p", "Réseaux sociaux :");
             conteneur.appendChild(listeReseaux);
+        }
+
+        if (association["site-web"]) {
+            ajouterTexte(conteneur, "p", "Site officiel :");
+            const lienSite = document.createElement("a");
+            lienSite.href = association["site-web"];
+            lienSite.target = "_blank";
+            lienSite.rel = "noopener noreferrer";
+            lienSite.textContent = "Consulter le site de l'UGB";
+            conteneur.appendChild(lienSite);
         }
     } catch (erreur) {
         console.error("Erreur lors du chargement des détails :", erreur);

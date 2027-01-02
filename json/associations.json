@@ -62,7 +62,7 @@
     {
         "id": 3,
         "nom": "Amicale des Etudiants de LSH",
-        "sigle": "AMELSH",
+        "sigle": "AME-LSH",
         "UFR": "LSH",
         "description": "L'amicale des étudiants de l'UFR de LSH vise à promouvoir la solidarité et le développement professionnel des étudiants en sciences humaines et sociales.",
         "categorie": "amicale",
@@ -223,35 +223,42 @@
         "reseaux-sociaux": {
             "facebook": "https://example.com/amecrac"
         },
-        "logo": "images/association-logo.jpeg"
+        "logo": "https://scontent.fdkr5-1.fna.fbcdn.net/v/t39.30808-6/513681000_122142492290605878_6141302444260584141_n.jpg?stp=dst-jpg_tt6&cstp=mx900x900&ctp=s900x900&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=nFXlrBMRPCkQ7kNvwEqwMHM&_nc_oc=AdoomSrvTpESqcntvQNOQUL8rgmU6gsg1StZbkwX9w9ZSRXPMuAU1xaKU9Xy6lNlkAJm0nRiE0E-N8ZVX7Pqs0Ko&_nc_zt=23&_nc_ht=scontent.fdkr5-1.fna&_nc_gid=Mt9npClunzDSzfCJyBpolg&_nc_ss=7b389&oh=00_AQaQ0_Lw39fYL4Yrqrh4D1QV6doww8HKPVACDDjUGoo99Q&oe=6B3E2B77"
     },
     {
         "id": 9,
-        "nom": "Club des étudiants en Métiers des Arts et de la Culture (Jootay MAC)",
-        "sigle": "JMAC",
-        "UFR": "CRAC",
-        "public-concerne": "Étudiants intéressés par les métiers des arts et de la culture",
-        "informations-provisoires": true,
-        "description": "Club des étudiants en Métiers des Arts et de la Culture de l'UFR CRAC.",
-        "categorie": "culturelle",
+        "nom": "Direction des Activités sportives et culturelles",
+        "sigle": "DASC",
+        "type-organisme": "Direction universitaire",
+        "UFR": null,
+        "public-concerne": "Étudiants et membres du personnel de l'UGB; accompagnement spécifique des étudiants sportifs de haut niveau et des étudiants en situation de handicap.",
+        "description": "Direction de l'Université Gaston Berger chargée de développer et d'encadrer les activités sportives et culturelles. Elle organise notamment la pratique sportive universitaire, accompagne les étudiants sportifs de haut niveau et contribue au développement culturel et à l'initiation aux arts.",
+        "categorie": "sportive",
         "activites": [
             {
-                "nom": "Ateliers artistiques",
-                "description": "Activités de pratique et de découverte de différentes formes artistiques."
+                "nom": "Sport universitaire et fédéral",
+                "description": "Promotion de la pratique sportive et préparation de la participation de l'UGB aux compétitions universitaires et fédérales."
             },
             {
-                "nom": "Présentation de créations étudiantes",
-                "description": "Rencontres où les étudiants peuvent partager leurs projets culturels."
+                "nom": "Sport de haut niveau",
+                "description": "Détection, encadrement et accompagnement des étudiants sportifs de haut niveau."
+            },
+            {
+                "nom": "Activités physiques et loisirs sportifs",
+                "description": "Promotion et animation d'activités physiques et de loisirs sportifs au sein de l'université."
+            },
+            {
+                "nom": "Activités culturelles et initiation aux arts",
+                "description": "Contribution à la politique de développement culturel et aux activités d'initiation aux arts."
             }
         ],
-        "date-creation": "2012-01-01",
-        "membres": 45,
-        "email": "jootay.mac@example.com",
-        "telephone": "+221 00 000 00 09",
-        "reseaux-sociaux": {
-            "facebook": "https://example.com/jootay-mac"
-        },
-        "logo": "images/association-logo.jpeg"
+        "date-creation": null,
+        "membres": null,
+        "email": "",
+        "telephone": "",
+        "reseaux-sociaux": {},
+        "site-web": "https://www.ugb.sn/fr/direction-des-activites-sportives-et-culturelles-dasc",
+        "logo": ""
     },
     {
         "id": 10,
@@ -285,8 +292,11 @@
         "id": 11,
         "nom": "Amicale des Élèves et Étudiants de la Commune de Koul",
         "sigle": "ADEECK",
+        "commune": "Koul",
+        "departement": "Tivaouane",
+        "region": "Thiès",
         "UFR": "",
-        "public-concerne": "Élèves et étudiants de la commune de Koul",
+        "public-concerne": "Élèves et étudiants originaires de la commune de Koul",
         "categorie": "amicale",
         "description": "Amicale regroupant les élèves et étudiants de la commune de Koul.",
         "activites": [
@@ -314,6 +324,10 @@
         "id": 12,
         "nom": "Cercle des Étudiants de Méckhé à l'Université de Saint-Louis",
         "sigle": "CEMUS",
+        "commune": "Méckhé",
+        "departement": "Tivaouane",
+        "region": "Thiès",
+        "public-concerne": "Étudiants originaires de Méckhé",
         "categorie": "amicale",
         "description": "Cercle regroupant les étudiants de Méckhé à l'Université de Saint-Louis.",
         "activites": [
@@ -343,13 +357,14 @@
     },
     {
         "id": 13,
-        "nom ": "Amicale des eleves et etudiants ressortissants de Ndiaganiao /UGB",
+        "nom": "Amicale des élèves et étudiants ressortissants de Ndiaganiao /UGB",
         "sigle": "AEERN/UGB",
         "categorie": "amicale",
         "commune": "Ndiaganiao",
         "departement": "Mbour",
         "region": "Thiès",
-        "annee": 2014,
+        "public-concerne": "Élèves et étudiants originaires de la commune de Ndiaganiao",
+        "date-creation": 2014,
         "membres": 197,
         "description": "Amicale regroupant les élèves et étudiants ressortissants de Ndiaganiao à l'Université Gaston Berger de Saint-Louis.",
         "logo": "AEERN_UGB.png.jpg",
@@ -363,38 +378,15 @@
                 "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
             }
         ],
-        "contact": {
+       
             "email": "aeern.ugb@gmail.com",
-            "telephone": "+221 76 744 53 75"
+            "telephone": "+221 76 744 53 75",
+        "reseaux-sociaux": {
+            "facebook": "https://www.facebook.com/aeern.ugb",
+            "instagram": "https://www.instagram.com/aeern.ugb"
         }
     },
-    {
-        "id": 14,
-        "nom": "Amicale des étudiants de l'UFR LSH",
-        "sigle": "AME-LSH",
-        "categorie": "amicale",
-        "commune": "Saint-Louis",
-        "departement": "Saint-Louis",
-        "region": "Saint-Louis",
-        "annee": null,
-        "membres": null,
-        "description": "Amicale regroupant les étudiants de l'UFR LSH à l'Université Gaston Berger de Saint-Louis.",
-        "logo": "AME_LSH.png.jpg",
-        "activites": [
-            {
-                "nom": "Rencontres et échanges",
-                "description": "Organisation de rencontres et d'échanges entre les membres pour renforcer les liens communautaires."
-            },
-            {
-                "nom": "Soutien académique",
-                "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
-            }
-        ],
-        "contact": {
-            "email": "ames.lsh@gmail.com",
-            "telephone": "+221 76 744 53 76"
-        }
-    },
+
     {
         "id": 15,
         "nom": "Coordination des Etudiants de Saint-Louis",
@@ -406,7 +398,7 @@
         "annee": null,
         "membres": null,
         "description": "Coordination regroupant les étudiants de Saint-Louis à l'Université Gaston Berger de Saint-Louis.",
-        "logo": "cesl.jpg",
+        "logo": "images/cesl.jpg",
         "activites": [
             {
                 "nom": "Revendications et plaidoyer",
@@ -430,7 +422,7 @@
         "annee": null,
         "membres": null,
         "description": "Amicale regroupant les étudiants de l'UFR des Sciences agronomiques de l'UGB à l'Université Gaston Berger de Saint-Louis.",
-        "logo": "AMESATA.png.jpg",
+        "logo": "images/AMESATA.png.jpg",
         "activites": [
             {
                 "nom": "competions entres les departements",
@@ -441,8 +433,12 @@
                 "description": "Mise en place de programmes de soutien académique pour aider les étudiants dans leurs études."
             }
         ],
-        "contact": {
-            "email": "amesata@gmail.com"
+        
+            "email": "amesata@gmail.com", 
+            "telephone": "+221 76 744 53 76",
+            "reseaux-sociaux": {
+                "facebook": "https://www.facebook.com/amesata",
+                "instagram": "https://www.instagram.com/amesata"
         }
     },
     {
@@ -505,7 +501,11 @@
   "id": 19,
   "nom": "Amicale des Étudiants Ressortissants de la Commune de Saint-Louis",
   "sigle": "AERCSL",
+  "commune": "Saint-Louis",
+  "departement": "Saint-Louis",
+  "region": "Saint-Louis",
   "UFR": null,
+  "public-concerne": "Étudiants originaires de la commune de Saint-Louis",
   "description": "Amicale regroupant les étudiants de l'Université Gaston Berger ressortissants de la commune de Saint-Louis.",
   "categorie": "amicale",
   "activites": [

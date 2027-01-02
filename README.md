@@ -130,8 +130,10 @@ Une fiche peut contenir les propriétés suivantes :
 | `id` | Identifiant numérique unique parmi toutes les fiches |
 | `nom` | Nom de l'association |
 | `sigle` | Sigle; utiliser une chaîne vide s'il n'est pas connu |
+| `type-organisme` | Précise si la fiche décrit une association ou un service universitaire |
 | `UFR` | UFR ou structure liée à l'association |
 | `public-concerne` | Public visé, notamment lorsque l'UFR n'est pas connue |
+| `commune`, `departement`, `region` | Origine géographique des membres pour une amicale territoriale |
 | `informations-provisoires` | `true` si la fiche contient des exemples fictifs à remplacer |
 | `description` | Courte présentation |
 | `categorie` | Valeur de catégorie, par exemple `culturelle` |
@@ -140,6 +142,7 @@ Une fiche peut contenir les propriétés suivantes :
 | `membres` | Nombre de membres, ou `null` si inconnu |
 | `email`, `telephone` | Coordonnées, ou chaîne vide si inconnues |
 | `reseaux-sociaux` | Liens vers les réseaux sociaux |
+| `site-web` | Adresse du site officiel, lorsqu'il existe |
 | `logo` | Adresse d'une image, ou chaîne vide pour utiliser l'image de remplacement |
 
 Exemple de structure (remplacer les exemples par des informations vérifiées) :
